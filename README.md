@@ -73,7 +73,7 @@ Un kanban classique branché sur vos outils (Jira, Trello, GitHub, votre modèle
 
 ---
 
-## ⚔️ Ascendrya — mon jeu, en solo
+## ⚔️ Ascendrya — un jeu du studio Kalyos
 
 > **Un RPG idle en pixel art qui tourne dans un coin de ton écran pendant que tu fais autre chose.**
 
@@ -87,7 +87,7 @@ Un kanban classique branché sur vos outils (Jira, Trello, GitHub, votre modèle
 [![Statut](https://img.shields.io/badge/Statut-Préinscriptions_ouvertes-22c55e?style=for-the-badge&labelColor=0d1117)](https://ascendrya.com)
 </div>
 
-Je le développe seul, avec deux camarades pour la conception du jeu et les tests bêta :
+Développé avec Akan et Pierre au sein de [Kalyos](https://kalyos.unicorn-geological.ts.net/), notre studio de jeux à trois :
 
 - 🖥️ **3 plateformes** — web, Windows (exe Electron + installateur) et Android (Capacitor)
 - 💾 **Mises à jour sans perte** — la CI installe l'ancienne version, sauvegarde, installe la nouvelle et vérifie que la partie est reprise
@@ -228,7 +228,7 @@ Mon **projet de fin d'études Epitech** — deux briques :
 
 <div align="center"><a href="https://orqea.dev"><img src="assets/orqea-board-en.png" alt="Orqea board" width="90%" /></a></div>
 
-- ⚔️ **[Ascendrya](https://ascendrya.com)** — my solo idle RPG for web, Windows and Android (Electron, Capacitor, CI). Pre-registrations open.
+- ⚔️ **[Ascendrya](https://ascendrya.com)** — an idle RPG for web, Windows and Android (Electron, Capacitor, CI), made with Akan and Pierre at Kalyos, our three-person game studio. Pre-registrations open.
 - 📰 **[GachaPulse](https://gachapulse.com)** — gaming media co-created with Antoine, ~3.6k visitors/month. React · Fastify · PostgreSQL.
 - 💊 **PharmaXcess** — my Epitech capstone: a 24/7 medicine vending machine plus a companion mobile app.
 - 💡 **GlowPilot** — fun, still-buggy side project: a local-first Bluetooth LED controller (hardware-verified BLE protocol, Windows automation, Android). Electron · React · Capacitor.
