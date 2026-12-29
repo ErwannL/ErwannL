@@ -10,6 +10,8 @@
 
 <br/>
 
+[![Portfolio](https://img.shields.io/badge/🚄_Portfolio-Voir_tous_mes_projets-f5b700?style=for-the-badge&labelColor=0d1117)](https://erwannl.github.io/portfolio/)
+
 [![Orqea](https://img.shields.io/badge/🚀_Orqea-orqea.dev-7c3aed?style=for-the-badge&labelColor=0d1117)](https://orqea.dev)
 [![Email](https://img.shields.io/badge/Contact-erwann.laplante.pro%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d1117)](mailto:erwann.laplante.pro@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Erwann_Laplante-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1117)](https://www.linkedin.com/in/erwann-laplante/)
